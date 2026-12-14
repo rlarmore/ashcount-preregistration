@@ -1,6 +1,6 @@
 # Ashcount pre-registration
 
-Frozen on 2026-12-13. Ashcount's claimed loss reductions (double-pane windows, ember-resistant vents, non-wood roof), its within-fire scoring model, the scoring rules and per-home predictions are frozen. They will be scored on CAL FIRE damage-inspection (DINS) fires that start on or after 2026-12-14.
+Frozen on 2026-12-13. Ashcount's claimed loss reductions (double-pane windows, ember-resistant vents, non-wood roof), its within-fire scoring model, the scoring rules and per-home predictions are frozen. They will be scored on CAL FIRE damage-inspection (DINS) fires that start on or after 2026-12-14, California time (Pacific). DINS start dates are local California dates.
 
 This repository holds only hashes, no data. The frozen files are kept privately; anyone given them can check that they hash to the values below. This commit's date is the independent timestamp.
 
